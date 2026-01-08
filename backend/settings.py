@@ -17,7 +17,7 @@ from pathlib import Path
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-
+'''
 # Default SQLite database — works locally, keeps your old data
 DATABASES = {
     'default': {
@@ -33,7 +33,7 @@ DATABASES ={
         conn_max_age=600
     )
 }
-'''
+
 
 
 #postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
@@ -63,7 +63,8 @@ SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b
 DEBUG = True
 #DEBUG= False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
+#ALLOWED_HOSTS = ["https://food-order-system-3xfl.onrender.com","localhost", "127.0.0.1"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
 
 '''
@@ -164,12 +165,18 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/3.2/howto/static-files/
 
+
 STATIC_URL = '/static/'
 #STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles_build','static')
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 #STATIC_ROOT = BASE_DIR / "staticfiles"
 STATICFILES_STORAGE = "whitenoise.storage.CompressedStaticFilesStorage"
-STATICFILES_DIRS = [os.path.join(BASE_DIR,'static')]
+STATICFILES_DIRS = []
+
+if (BASE_DIR / "static").exists():
+    STATICFILES_DIRS.append(BASE_DIR / "static")
+
+#STATICFILES_DIRS = [os.path.join(BASE_DIR,'static')]
 
 # ... other settings
 #STATICFILES_DIRS = [BASE_DIR / 'static']

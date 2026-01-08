@@ -1,0 +1,27 @@
+from django.core.management.base import BaseCommand
+from django.contrib.auth import get_user_model
+import os
+
+User = get_user_model()
+
+class Command(BaseCommand):
+    help = "Create superuser if it does not exist"
+
+    def handle(self, *args, **options):
+        username = os.getenv("admin")
+        email = os.getenv(" ")
+        password = os.getenv("admin123")
+
+        if not username or not password:
+            self.stdout.write("❌ Missing superuser env vars")
+            return
+
+        if not User.objects.filter(username=username).exists():
+            User.objects.create_superuser(
+                username=username,
+                email=email,
+                password=password
+            )
+            self.stdout.write("✅ Superuser created")
+        else:
+            self.stdout.write("ℹ️ Superuser already exists")
