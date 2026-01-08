@@ -8,9 +8,9 @@ class Command(BaseCommand):
     help = "Create superuser if it does not exist"
 
     def handle(self, *args, **options):
-        username = os.getenv("admin")
-        email = os.getenv(" ")
-        password = os.getenv("admin123")
+        username = os.getenv("DJANGO_SU_NAME")
+        email = os.getenv("DJANGO_SU_EMAIL")
+        password = os.getenv("DJANGO_SU_PASSWORD")
 
         if not username or not password:
             self.stdout.write("❌ Missing superuser env vars")
