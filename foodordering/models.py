@@ -26,7 +26,7 @@ class Food(models.Model):
     item_name = models.CharField(max_length=50)
     item_price = models.DecimalField(max_digits=50,decimal_places=2)
     item_description = models.TextField(max_length=500,null=True,blank=True)
-    image = models.CloudinaryField(upload_to ='food_images/')
+    image = CloudinaryField(upload_to ='food_images/')
     item_quantity = models.CharField(max_length=50)
     is_available = models.BooleanField(default=True)
 
