@@ -60,8 +60,8 @@ DATABASES ={
 SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-#DEBUG = True
-DEBUG= False
+DEBUG = True
+#DEBUG= False
 
 ALLOWED_HOSTS = ["*"]
 #ALLOWED_HOSTS = ["https://food-order-system-3xfl.onrender.com","localhost", "127.0.0.1"]
