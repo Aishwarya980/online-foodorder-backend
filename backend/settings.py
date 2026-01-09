@@ -60,12 +60,18 @@ DATABASES ={
 SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
-#DEBUG= False
+#DEBUG = True
+DEBUG= False
 
 ALLOWED_HOSTS = ["*"]
 #ALLOWED_HOSTS = ["https://food-order-system-3xfl.onrender.com","localhost", "127.0.0.1"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://online-foodorder-backend-1.onrender.com"
+]
+LOGIN_REDIRECT_URL = '/admin/'
+LOGOUT_REDIRECT_URL = '/admin/login/'
 
 '''
 SECRET_KEY   = os.environ.get('SECRET_KEY',default='django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b')
