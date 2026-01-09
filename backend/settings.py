@@ -68,7 +68,7 @@ ALLOWED_HOSTS = ["*"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
 
 CSRF_TRUSTED_ORIGINS = [
-    "https://online-foodorder-backend-1.onrender.com"
+    "https://online-foodorder-backend-3.onrender.com"
 ]
 LOGIN_REDIRECT_URL = '/admin/'
 LOGOUT_REDIRECT_URL = '/admin/login/'
@@ -99,16 +99,10 @@ INSTALLED_APPS = [
     'foodordering',
     'corsheaders',
     'rest_framework',
-<<<<<<< HEAD
-     'cloudinary',
-    'cloudinary_storage',
-]
-
-=======
     'cloudinary',
     'cloudinary_storage',
 ]
->>>>>>> 96c443d70a5350e66176260cb26d3b0822b74c05
+
 DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
 
 CLOUDINARY_STORAGE = {
@@ -208,9 +202,9 @@ if (BASE_DIR / "static").exists():
 # Use an external database as Vercel does not support SQLite in production.
 
 
-MEDIA_URL = '/media/'
+#MEDIA_URL = '/media/'
 #MEDIA_ROOT = BASE_DIR/'media'
-MEDIA_ROOT = os.path.join(BASE_DIR,'media')
+#MEDIA_ROOT = os.path.join(BASE_DIR,'media')
 # Default primary key field type
 # https://docs.djangoproject.com/en/3.2/ref/settings/#default-auto-field
 
