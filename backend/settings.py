@@ -99,7 +99,16 @@ INSTALLED_APPS = [
     'foodordering',
     'corsheaders',
     'rest_framework',
+    'cloudinary',
+    'cloudinary_storage',
 ]
+DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
+
+CLOUDINARY_STORAGE = {
+    'CLOUD_NAME': 'dlfxaa8zk',
+    'API_KEY': '293788674824148',
+    'API_SECRET': '**********',
+}
 CORS_ALLOW_ALL_ORIGINS = True
 CORS_ALLOW_CREDENTIALS = True
 
