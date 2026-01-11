@@ -80,7 +80,7 @@ def register_user(request):
 
 from django.db.models import  Q
 from django.contrib.auth.hashers import check_password
-@api_view(['POST'])
+@api_view(['POST','GET'])
 def login_user(request):
     identifier = request.data.get('emailcont')
     password = request.data.get('password')
