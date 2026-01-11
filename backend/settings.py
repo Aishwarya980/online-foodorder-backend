@@ -64,7 +64,7 @@ DEBUG = True
 #DEBUG= False
 
 #ALLOWED_HOSTS = ["*"]
-ALLOWED_HOSTS = ["https://online-foodorder-backend-7.onrender.com","127.0.0.1","localhost"]
+ALLOWED_HOSTS = ["https://online-foodorder-backend-7.onrender.com"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
 
 CSRF_TRUSTED_ORIGINS = [
