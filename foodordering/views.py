@@ -65,7 +65,7 @@ def random_foods(request):
     return Response(serializer.data)
 
 from django.contrib.auth.hashers import  make_password
-@api_view(['POST'])
+@api_view(['POST','GET'])
 def register_user(request):
     first_name = request.data.get('firstname')
     last_name = request.data.get('lastname')
