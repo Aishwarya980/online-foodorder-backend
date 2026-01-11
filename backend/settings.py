@@ -68,7 +68,7 @@ ALLOWED_HOSTS = ["*"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
 
 CSRF_TRUSTED_ORIGINS = [
-     "https://online-foodorder-backend-6.onrender.com"
+     "https://online-foodorder-backend-7.onrender.com"
 ]
 LOGIN_REDIRECT_URL = '/admin/'
 LOGOUT_REDIRECT_URL = '/admin/login/'
