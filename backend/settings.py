@@ -110,11 +110,21 @@ import cloudinary.api
 
 DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
 
+#cloudinary.config(
+ #   'CLOUD_NAME'=os.environ.get('dlfxaa8zk'),
+  #  'API_KEY'=os.environ.get('293788674824148'),
+   # 'API_SECRET'=os.environ.get("**********"),
+#)
 cloudinary.config(
-    cloud_name=os.environ.get('dlfxaa8zk'),
-    api_key=os.environ.get('293788674824148'),
-    api_secret=os.environ.get("**********"),
+    cloud_name=os.environ.get('CLOUD_NAME'),
+    api_key=os.environ.get('API_KEY'),
+    api_secret=os.environ.get('API_SECRET'),
 )
+CLOUDINARY_STORAGE = {
+    'CLOUD_NAME': os.environ.get('CLOUDINARY_CLOUD_NAME'),
+    'API_KEY': os.environ.get('CLOUDINARY_API_KEY'),
+    'API_SECRET': os.environ.get('CLOUDINARY_API_SECRET'),
+}
 
 '''
 CLOUDINARY_STORAGE = {
