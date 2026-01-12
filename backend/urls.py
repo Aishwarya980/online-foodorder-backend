@@ -31,3 +31,11 @@ urlpatterns += staticfiles_urlpatterns()
 
 
 
+
+
+
+
+
+
+
+
