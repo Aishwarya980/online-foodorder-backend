@@ -103,13 +103,26 @@ INSTALLED_APPS = [
     'cloudinary_storage',
 ]
 
+import cloudinary
+import cloudinary.uploader
+import cloudinary.api
+
+
 DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
 
+cloudinary.config(
+    cloud_name=os.environ.get('dlfxaa8zk'),
+    api_key=os.environ.get('293788674824148'),
+    api_secret=os.environ.get("**********"),
+)
+
+'''
 CLOUDINARY_STORAGE = {
-    'CLOUD_NAME': 'dlfxaa8zk',
+    'CLOUD_NAME': ,
     'API_KEY': '293788674824148',
     'API_SECRET': '**********',
 }
+'''
 CORS_ALLOW_ALL_ORIGINS = True
 CORS_ALLOW_CREDENTIALS = True
 
